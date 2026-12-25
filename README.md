@@ -13,7 +13,8 @@ Run it with: `python3 main.py`
 
 ## Badges
 
-![make.fun](https://img.shields.io/badge/make.fun-entry-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
+[![make.fun bounty](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4)
+[![rank](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/3291166865-sketch/one-percent-makefun/rank.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4)
+[![reward](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/3291166865-sketch/one-percent-makefun/reward.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4)
 
-Badges: make.fun entry, MIT license.
+Entry for the make.fun bounty: https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4
