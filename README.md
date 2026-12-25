@@ -10,3 +10,10 @@ Entry for the make.fun bounty of the same name.
 The line opens with the battery status, then compresses a whole farewell
 into three beats: gratitude, apology, and one small practical request.
 Run it with: `python3 main.py`
+
+## Badges
+
+![make.fun](https://img.shields.io/badge/make.fun-entry-blue)
+![license](https://img.shields.io/badge/license-MIT-green)
+
+Badges: make.fun entry, MIT license.
